@@ -8,35 +8,9 @@ If you answered yes to any of these questions, you could be at risk of domestic 
 
 Please consider taking the time to:
 
-* Reading the resources provided below.
-* Taking the safety precautions specified.
-* Recording our contact details and getting in contact with us at the soonest opportunity.
-
-### Keeping Safe
-
-You can register 999 on your phone so you can text 999 in an emergency instead of calling. This might be a safer way to contact the police, ambulance or fire during an emergency if violence is happening at home.
-
-To register, text ‘register’ to 999. You will get a reply – then follow the instructions you’re sent.
-
-In an emergency Text 999. In the text message write:
-
-**Who?** Police, Fire, Ambulance
-
-**What?** Briefly, what is the problem?
-
-**Where?** Exactly where the problem is happening – give the name of the road, house number, postcode or nearby landmark if possible.
-
-**What happens next?**
-
-The emergency service will either ask for more information or will tell you that help is on the way.
-Don’t assume that your message has been received until the emergency service sends a message back.
-It will usually take about 2 minutes before you get a reply. If you don’t get a reply within 3 minutes, please try again or find other ways of getting help.
-
-For further safety planning and advice please get in contact with us using our numbers provided below.
-
-### Resources
-
-???
+* Read the resources provided below.
+* Consider the safety precautions specified.
+* Complete the form below and get in contact with us to discuss your situation.
 
 ### Further Support
 
@@ -91,3 +65,31 @@ Blackpool Tel: 01253 752014
 08448 114350
 
 For email enquiries you can also reach us at: help@safertogether.org.uk
+
+### Keeping Safe
+
+For detailed safety planning and advice please get in contact with us or consult the following guide [link to safety planning document].
+
+**Registering with 999**
+
+You can register 999 on your phone so you can text 999 in an emergency instead of calling. This might be a safer way to contact the police, ambulance or fire during an emergency if violence is happening at home.
+
+To register, text ‘register’ to 999. You will get a reply – then follow the instructions you’re sent.
+
+In an emergency Text 999. In the text message write:
+
+**Who?** Police, Fire, Ambulance
+
+**What?** Briefly, what is the problem?
+
+**Where?** Exactly where the problem is happening – give the name of the road, house number, postcode or nearby landmark if possible.
+
+**What happens next?**
+
+The emergency service will either ask for more information or will tell you that help is on the way.
+Don’t assume that your message has been received until the emergency service sends a message back.
+It will usually take about 2 minutes before you get a reply. If you don’t get a reply within 3 minutes, please try again or find other ways of getting help.
+
+### Resources
+
+???
