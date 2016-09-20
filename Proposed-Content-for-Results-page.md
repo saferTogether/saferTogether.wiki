@@ -2,6 +2,8 @@
 
 ### What to do next
 
+Understanding the risk they are in, ’What to do next’, ‘info about the MARAC’
+
 ### Keeping Safe
 
 You can register 999 on your phone so you can text 999 in an emergency instead of calling. This might be a safer way to contact the police, ambulance or fire during an emergency if violence is happening at home.
