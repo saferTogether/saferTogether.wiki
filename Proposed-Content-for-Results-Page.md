@@ -1,8 +1,16 @@
 # Proposed Content for Results Page
 
+Thank you for completing the survey. You responded yes to x questions.
+
 ### What to do next
 
-Understanding the risk they are in, ’What to do next’, ‘info about the MARAC’
+If you answered yes to any of these questions, you could be at risk of domestic violence. 
+
+Please consider taking the time to:
+
+* Reading the resources provided below.
+* Taking the safety precautions specified.
+* Recording our contact details and getting in contact with us at the soonest opportunity.
 
 ### Keeping Safe
 
@@ -24,13 +32,33 @@ The emergency service will either ask for more information or will tell you that
 Don’t assume that your message has been received until the emergency service sends a message back.
 It will usually take about 2 minutes before you get a reply. If you don’t get a reply within 3 minutes, please try again or find other ways of getting help.
 
+For further safety planning and advice please get in contact with us using our numbers provided below.
+
 ### Resources
 
 ???
 
 ### Further Support
 
-If you need further guidance, support, or safety advice please do not hesitate to get in contact with one of our local services below.
+If you need further guidance, support, or are planning on leaving your partner and need safety advice we would love to help you. 
+
+Please submit the form below and your details will be sent to us along with your results from the survey.
+
+We will not contact you unless you would like us to, in which case please specify how you would like to be contacted and a time that is convenient.
+
+*Name:
+
+*Email: 
+
+*Phone Number:
+
+Message:
+
+Send       *Required
+
+### Contact us
+
+If you would prefer to contact us, please take note of our number, store it safely, and do not hesitate to get in contact with one of our local services below.
 
 **Services by area**
 
@@ -62,18 +90,4 @@ Blackpool Tel: 01253 752014
 
 08448 114350
 
-For email enquiries you can reach us at: help@safertogether.org.uk
-
-### Contact us
-
-Alternatively, fill out the form below with a suitable time to contact you and we will get in touch.
-
-*Name:
-
-*Email: 
-
-*Phone Number:
-
-Message:
-
-Send       *Required
+For email enquiries you can also reach us at: help@safertogether.org.uk
