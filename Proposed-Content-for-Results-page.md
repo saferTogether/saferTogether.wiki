@@ -66,7 +66,7 @@ For email enquiries you can reach us at: help@safertogether.org.uk
 
 ### Contact us
 
-Alternatively, fill out the form below with a suitable time 
+Alternatively, fill out the form below with a suitable time to contact you and we will get in touch.
 
 *Name:
 
