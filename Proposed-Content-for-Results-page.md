@@ -60,7 +60,7 @@ Blackpool Tel: 01253 752014
 
 08448 114350
 
-For email enquiries contact: info@safertogether.org.uk
+For email enquiries you can reach us at: info@safertogether.org.uk
 
 ### Contact us
 
