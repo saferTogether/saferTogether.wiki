@@ -20,6 +20,10 @@ The emergency service will either ask for more information or will tell you that
 Don’t assume that your message has been received until the emergency service sends a message back.
 It will usually take about 2 minutes before you get a reply. If you don’t get a reply within 3 minutes, please try again or find other ways of getting help.
 
+### Resources
+
+???
+
 ### Further Support
 
 If you need further guidance, support, or safety advice please do not hesitate to get in contact with one of our local services below.
